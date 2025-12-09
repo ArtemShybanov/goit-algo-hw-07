@@ -1,6 +1,6 @@
-'''
+"""
 Declare AVLNode class and create main builder function
-'''
+"""
 
 class AVLNode:
     def __init__(self, key):
